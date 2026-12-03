@@ -19,6 +19,7 @@ Cada pasta de unidade é um projeto: tem o próprio `requirements.txt`, um READM
 ### Unidade 2 — Estatística
 
 - **Aula 05 (19/10) — Estatística Descritiva:** [exercicio_aula05.ipynb](Unidade_02/Aula_05/exercicio_aula05.ipynb)
+- **Aula 06 (26/10) — Imputação e Normalização de Dados:** [exercicio_aula06.ipynb](Unidade_02/Aula_06/exercicio_aula06.ipynb)
 
 ## Como reproduzir
 
